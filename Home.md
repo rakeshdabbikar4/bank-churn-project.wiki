@@ -28,8 +28,6 @@ Use the sidebar to navigate between pages.
 
 ---
 
-This wiki helps interviewers and recruiters quickly understand your project.
-
 ### 🔗 Connect With Me
 [LinkedIn](https://www.linkedin.com/in/rakeshdabbikar)
 
