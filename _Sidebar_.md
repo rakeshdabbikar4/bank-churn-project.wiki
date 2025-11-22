@@ -1,19 +1,19 @@
-# Navigation
+## 📚 Navigation
 
-- [[Home]]
-- [[Overview]]
-- [[Dataset Details]]
-- [[EDA Summary]]
-- [[Modeling Approach]]
-- [[Model Evaluation]]
-- [[Business Insights]]
-- [[Future Work]]
+- [🏠 Home](./Home)
+- [📊 Overview](./Overview)
+- [📁 Dataset Details](./Dataset-Details)
+- [🔍 EDA Summary](./EDA-Summary)
+- [🤖 Modeling Approach](./Modeling-Approach)
+- [📈 Model Evaluation](./Model-Evaluation)
+- [💡 Business Insights](./Business-Insights)
+- [🚀 Future Work](./Future-Work)
 
 ---
 
-# Quick Links
+## ⚡ Quick Links
 
-- [[Bank_Churn_Case_Study.pdf]]
-- [[Cleaned Notebook.ipynb]]
-- [[bank_churn_dataset.csv]]
-- [[banner.png]]
+- [📄 Case Study PDF](../blob/main/Bank_Churn_Case_Study.pdf)
+- [📘 Cleaned Notebook](../blob/main/EDA_Modeling_cleaned.ipynb)
+- [📊 Dataset (CSV)](../blob/main/data/bank_churn_dataset.csv)
+- [🖼️ Banner Image](../blob/main/banner.png)
