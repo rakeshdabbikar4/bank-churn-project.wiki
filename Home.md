@@ -1,6 +1,3 @@
-### 🔗 Connect With Me
-[LinkedIn](https://www.linkedin.com/in/rakeshdabbikar)
-
 # Bank Churn Prediction — Project Wiki
 
 Welcome to the official Wiki for the **Bank Customer Churn Prediction** project.
@@ -32,4 +29,8 @@ Use the sidebar to navigate between pages.
 ---
 
 This wiki helps interviewers and recruiters quickly understand your project.
+
+### 🔗 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/rakeshdabbikar)
+
 
