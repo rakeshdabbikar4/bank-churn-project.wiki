@@ -15,6 +15,6 @@
 - [Download Case Study (PDF)](../blob/main/Bank_Churn_Case_Study.pdf)
 - [Cleaned Notebook](../blob/main/Cleaned Notebook.ipynb)
 - [Download Dataset](../blob/main/bank_churn_dataset.csv)
-- [Banner Image](../blob/main/banner.png)
+- 
 
 
