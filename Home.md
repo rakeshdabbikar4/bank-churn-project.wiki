@@ -1,3 +1,6 @@
+### 🔗 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/rakeshdabbikar)
+
 # Bank Churn Prediction — Project Wiki
 
 Welcome to the official Wiki for the **Bank Customer Churn Prediction** project.
