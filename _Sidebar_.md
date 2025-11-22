@@ -12,11 +12,9 @@
 ---
 
 # Quick Links  
-- [📄 Download Case Study (PDF)](https://raw.githubusercontent.com/YOUR-USERNAME/bank-churn-project/main/Bank_Churn_Case_Study.pdf)
+- [Download Case Study (PDF)](../blob/main/Bank_Churn_Case_Study.pdf)
+- [Cleaned Notebook](../blob/main/EDA_Modeling_cleaned.ipynb)
+- [Download Dataset](../blob/main/bank_churn_dataset.csv)
+- [Banner Image](../blob/main/banner.png)
 
-- [📝 Cleaned Notebook](https://raw.githubusercontent.com/YOUR-USERNAME/bank-churn-project/main/EDA_Modeling_cleaned.ipynb)
-
-- [📊 Download Dataset (CSV)](https://raw.githubusercontent.com/YOUR-USERNAME/bank-churn-project/main/bank_churn_dataset.csv)
-
-- [🖼️ Banner Image](https://raw.githubusercontent.com/YOUR-USERNAME/bank-churn-project/main/banner.png)
 
