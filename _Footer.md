@@ -10,6 +10,6 @@
 
 <p align="center">
   <small>
-    Contact: <a href="mailto:rakeshdabbikar4@gmail.com">rakeshdabbikar4@gmail.com</a> • License: MIT
+    Contact: <a href="mailto:rakeshdabbikar@gmail.com">rakeshdabbikar4@gmail.com</a> • License: MIT
   </small>
 </p>
