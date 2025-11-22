@@ -15,5 +15,5 @@
 
 - [📄 Case Study PDF](../blob/main/Bank_Churn_Case_Study.pdf)
 - [📘 Cleaned Notebook](../blob/main/EDA_Modeling_cleaned.ipynb)
-- [📊 Dataset (CSV)](../blob/main/data/bank_churn_dataset.csv)
+- [📊 Dataset (CSV)](https://github.com/rakeshdabbikar4/bank-churn-project/blob/main/data/bank_churn_dataset.xlsx)
 - [🖼️ Banner Image](../blob/main/banner.png)
